@@ -12,5 +12,5 @@ These two concepts match two direct interfaces:
 ## Job Launcher:
 The job launcher is the entry point to launch Spring Batch jobs.
 
-**Job**, which is typically a Spring bean configured in Spring Batch XML, and 
+**Job**, which is typically a Spring bean configured in Spring Batch XML, and   
 **JobParameters**, which is usually created on the fly by the launching mechanism.
