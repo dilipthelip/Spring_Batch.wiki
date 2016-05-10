@@ -27,3 +27,9 @@ The job launcher is the entry point to launch Spring Batch jobs.
 
 **Job**, which is typically a Spring bean configured in Spring Batch XML, and   
 **JobParameters**, which is usually created on the fly by the launching mechanism.
+
+### Who calls the job launcher ?
+
+Your own Java program can use the job launcher to launch a job, but so can command-line programs or schedulers (like cron or the Java-based Quartz scheduler).
+
+ Spring Batch provides one implementation of the JobLauncher interface: SimpleJobLauncher. 
