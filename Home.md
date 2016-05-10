@@ -45,3 +45,13 @@ Spring Batch provides **two implementations** of the **JobRepository** interface
 * one stores metadata in memory, which is useful for testing or when you don’t want monitoring or restart capabilities; 
 * the other stores metadata in a relational database.
 
+
+Spring Batch delivers the following to support persistent job repositories:
+
+* SQL scripts to create the necessary database tables for the most popular database engines
+
+* A database implementation of JobRepository (SimpleJobRepository) that executes all necessary SQL statements to insert, update, and query the job repository tables
+
+The SQL scripts to create the database tables are located in the core Spring Batch JAR file (for example, spring-batch-core-2.1.x.jar, depending on the minor version of the framework you’re using) in the org.springframework.batch.core package. The SQL scripts use the following naming convention:
+* schema-[database].sql for creating tables and  
+* schema-drop-[database].sql for dropping tables, where [database] is the name of a database engine. 
