@@ -41,7 +41,7 @@ The job repository maintains all metadata related to job executions.
 
 The job launcher delegates job creation to the job repository, and a job calls the job repository during execution to store its current state. This is useful to monitor how your job executions proceed and to restart a job exactly where it failed. Note that the Spring Batch runtime handles all calls to the job repository, meaning that persistence of the job execution metadata is transparent to the application code.
 
-Spring Batch provides two implementations of the JobRepository interface:  
+Spring Batch provides **two implementations** of the **JobRepository **interface:  
 * one stores metadata in memory, which is useful for testing or when you don’t want monitoring or restart capabilities; 
 * the other stores metadata in a relational database.
 
