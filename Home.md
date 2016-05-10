@@ -56,6 +56,6 @@ The SQL scripts to create the database tables are located in the **core Spring B
 * **schema-[database].sql** for creating tables and  
 * **schema-drop-[database].sql** for dropping tables, where [database] is the name of a database engine. 
 
-The Job Repository requires **Datasource **and **TransactionManager**.
+The Job Repository requires **Datasource** and **TransactionManager** .
 
 ![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/038fig01_alt.jpg)
