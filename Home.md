@@ -33,3 +33,11 @@ The job launcher is the entry point to launch Spring Batch jobs.
 Your own Java program can use the job launcher to launch a job, but so can command-line programs or schedulers (like cron or the Java-based Quartz scheduler).
 
  Spring Batch provides one implementation of the JobLauncher interface: **SimpleJobLauncher**. 
+
+
+## The Job Repository:
+
+The job repository maintains all metadata related to job executions. 
+
+The job launcher delegates job creation to the job repository, and a job calls the job repository during execution to store its current state. This is useful to monitor how your job executions proceed and to restart a job exactly where it failed. Note that the Spring Batch runtime handles all calls to the job repository, meaning that persistence of the job execution metadata is transparent to the application code.
+
