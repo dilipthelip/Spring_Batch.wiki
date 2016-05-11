@@ -95,3 +95,19 @@ Decomposing a job into steps is cleaner from **both a modeling and a pragmatic**
 Tasklet Java interface contains only one method, execute, to process some unit of work.  
 Tasklet tag will be present inside the step tag.
 
+You implement your own Tasklet when you need to perform processing, such as decompressing files, calling a stored procedure, or deleting temporary files at the end of a job.
+
+### Chunk:
+If the job is a regular read-process-write process then we can make use of chunk element mapped to a tasklet.
+
+`<batch:step id="readWriteProducts">`  
+	`<batch:tasklet>`  
+		`<batch:chunk reader="productReader" writer="productWriter" commit-interval="1" skip-limit="1">`  
+			`<batch:skippable-exception-classes>`  
+				`<batch:include	class="org.springframework.batch.item.file.FlatFileParseException">`  
+				`</batch:include>`  
+			`</batch:skippable-exception-classes>`  
+		`</batch:chunk>`  
+	`</batch:tasklet>`  
+`</batch:step>`  
+
