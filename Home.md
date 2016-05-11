@@ -86,3 +86,5 @@ It provides a well defined model - Spring batch XML configuration to model the j
 
 ### Dynamic Aspect:
 It provides the string run time foundation to execute and dynamically manage jobs.
+
+![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/02fig04.jpg)
