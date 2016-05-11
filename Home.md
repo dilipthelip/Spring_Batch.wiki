@@ -118,3 +118,5 @@ Job	        A batch process, or sequence of steps	                  The import p
 Job instance	A specific run of a job	                                  The import products job run on June 27, 2010
 
 Job execution	The execution of a job instance (with success or failure) The first run of the import products job on June 27, 2010
+
+**JobInstance = Job + JobParameters**
