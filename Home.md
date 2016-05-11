@@ -62,4 +62,4 @@ The Job Repository requires **Datasource** and **TransactionManager** .
 
 ### Who populates the batch tables ?
 
-**LaunchDatabaseAndConsole** class and then the **GeneratesJobMetaData** class (in the source code from this book). The latter class launches a job several times to populate the batch metadata tables. 
+**LaunchDatabaseAndConsole** class and then the **GeneratesJobMetaData** class . The latter class launches a job several times to populate the batch metadata tables. 
