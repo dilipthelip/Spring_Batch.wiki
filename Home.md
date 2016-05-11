@@ -88,3 +88,5 @@ It provides a well defined model - Spring batch XML configuration to model the j
 It provides the string run time foundation to execute and dynamically manage jobs.
 
 ![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/02fig04.jpg)
+
+Decomposing a job into steps is cleaner from **both a modeling and a pragmatic** perspective because steps are easier to test and maintain than is one monolithic job. **Jobs can also reuse steps**; for example, you can reuse the decompress step from the import products job in any job that needs to decompress an archive—you only need to change the configuration.
