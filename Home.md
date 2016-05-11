@@ -77,3 +77,11 @@ The Job Repository requires **Datasource** and **TransactionManager** .
 # ANATOMY OF A JOB
 
 A job is the heart of the Spring Batch Application.
+A job has two aspects : a static aspect used for **job modeling** and a dynamic aspect used for **runtime job 
+management.**
+
+### Static Aspect:
+It provides a well defined model - Spring batch XML configuration to model the job.
+
+### Dynamic Aspect:
+It provides the string run time foundation to execute and dynamically manager jobs.
