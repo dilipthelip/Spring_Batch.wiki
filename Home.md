@@ -59,3 +59,7 @@ The SQL scripts to create the database tables are located in the **core Spring B
 The Job Repository requires **Datasource** and **TransactionManager** .
 
 ![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/038fig01_alt.jpg)
+
+### Who populates the batch tables ?
+
+**LaunchDatabaseAndConsole** class and then the **GeneratesJobMetaData **class (in the source code from this book). The latter class launches a job several times to populate the batch metadata tables. 
