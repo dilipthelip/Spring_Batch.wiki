@@ -63,3 +63,9 @@ The Job Repository requires **Datasource** and **TransactionManager** .
 ### Who populates the batch tables ?
 
 **LaunchDatabaseAndConsole** class and then the **GeneratesJobMetaData** class . The latter class launches a job several times to populate the batch metadata tables. 
+
+## Advantages of Persistent DB over In Memory Database :
+
+**Can I use the in-memory job repository in production?** You should avoid doing that; the in-memory job repository is meant for **development and testing**. Some people run the in-memory job repository successfully in production because it works correctly under specific conditions (**it isn’t designed for concurrent access**, when multiple jobs can run at the same time). If you get errors with the in-memory job repository and if you really don’t want to create batch tables in your database, use the persistent job repository with an in-memory database (like H2 or Derby).
+
+**What are the benefits of the persistent job repository?** The benefits are **monitoring, restart, and clustering**. You can browse the batch execution metadata to monitor your batch executions. When a job fails, the execution metadata is still available, and you can use it to restart the job where it left off. The persistent job repository, thanks to the isolation the database provides, **prevents launching the exact same job from multiple nodes at the same time**. Consider the **persistent job repository as a safeguard against concurrency issues** when creating batch entities in the database.
