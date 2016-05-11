@@ -111,5 +111,10 @@ If the job is a regular read-process-write process then we can make use of chunk
 	`</batch:tasklet>`  
 `</batch:step>`  
 
+### The Job, Job Instance, and Job Execution:
 
+Term                            Description                                   Example                                                                      
 
+Job	        A batch process, or sequence of steps	                  The import products job
+Job instance	A specific run of a job	                                  The import products job run on June 27, 2010
+Job execution	The execution of a job instance (with success or failure) The first run of the import products job on June 27, 2010
