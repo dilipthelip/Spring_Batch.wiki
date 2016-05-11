@@ -84,4 +84,4 @@ management.**
 It provides a well defined model - Spring batch XML configuration to model the job.
 
 ### Dynamic Aspect:
-It provides the string run time foundation to execute and dynamically manager jobs.
+It provides the string run time foundation to execute and dynamically manage jobs.
