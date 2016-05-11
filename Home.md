@@ -73,3 +73,7 @@ The Job Repository requires **Datasource** and **TransactionManager** .
 **Does the persistent job repository add overhead?** Compared to the in-memory job repository, yes. Communicating with a potentially remote database is always more costly than speaking to local in-memory objects. **But the overhead is usually small compared to the actual business processing.** The benefits the persistent job repository brings to batch applications are worth the limited overhead!
 
 **Can I use a different database for the persistent job repository and my business data?** Yes, but be careful with transaction management. You can use the Java Transaction API (JTA) to make transactions span both databases: the batch tables and the business tables will always be synchronized, but **you’ll add overhead because managing multiple transactional resources is more expensive than managing just one.** If transactions don’t span the two databases, **batch execution metadata and business data can get unsynchronized on failure.** Data such as skipped items could then become inaccurate, or you could see problems on restart. To make your life easier (and your jobs faster and reliable), store the batch metadata in the same database as the business data.
+
+# ANATOMY OF A JOB
+
+A job is the heart of the Spring Batch Application.
