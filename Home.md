@@ -136,7 +136,7 @@ By declaring the **Spring Batch namespace as the default namespace in the root X
 `<beans:beans`
   **`xmlns="http://www.springframework.org/schema/batch"`**
   `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-  `xmlns:beans="http://www.springframework.org/schema/beans"`
+ **`xmlns:beans="http://www.springframework.org/schema/beans"`**
   `xsi:schemaLocation="http://www.springframework.org/schema/batch`
     `http://www.springframework.org/schema/batch/spring-batch.xsd`
     `http://www.springframework.org/schema/beans`
