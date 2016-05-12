@@ -125,3 +125,6 @@ Job execution	The execution of a job instance (with success or failure) The firs
 
 Spring Batch provides a dedicated XML vocabulary and namespace to configure its entities.
 
+By hiding internal Spring Batch implementation details, this vocabulary provides a simple way to configure core components like jobs and steps as well as the job repository used for job metadata.
+
+The Spring Batch XML vocabulary is implemented in Spring Batch jars, automatically discovered, and handled by Spring.
