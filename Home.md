@@ -128,3 +128,23 @@ Spring Batch provides a dedicated XML vocabulary and namespace to configure its 
 By hiding internal Spring Batch implementation details, this vocabulary provides a simple way to configure core components like jobs and steps as well as the job repository used for job metadata.
 
 The Spring Batch XML vocabulary is implemented in Spring Batch jars, automatically discovered, and handled by Spring.
+
+
+By declaring the **Spring Batch namespace as the default namespace in the root XML element**. By doing this you don't have to prefix the batch elements with **"batch"** tag.
+
+`<?xml version="1.0" encoding="UTF-8"?>`
+`<beans:beans`
+  **`xmlns="http://www.springframework.org/schema/batch"`**
+  `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+  `xmlns:beans="http://www.springframework.org/schema/beans"`
+  `xsi:schemaLocation="http://www.springframework.org/schema/batch`
+    `http://www.springframework.org/schema/batch/spring-batch.xsd`
+    `http://www.springframework.org/schema/beans`
+    `http://www.springframework.org/schema/beans/spring-beans.xsd">`
+
+  `<job id="importProductsJob">`
+
+    `(...)`
+  `</job>`
+
+`</beans:beans>`
