@@ -120,3 +120,8 @@ Job instance	A specific run of a job	                                  The impor
 Job execution	The execution of a job instance (with success or failure) The first run of the import products job on June 27, 2010
 
 **JobInstance = Job + JobParameters**
+
+## THE SPRING BATCH XML VOCABULARY:
+
+Spring Batch provides a dedicated XML vocabulary and namespace to configure its entities.
+
