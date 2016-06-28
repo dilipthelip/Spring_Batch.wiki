@@ -148,3 +148,15 @@ By declaring the **Spring Batch namespace as the default namespace in the root X
   `</job>`
 
 `</beans:beans>`
+
+
+## **Main tags in Spring Batch XML**
+
+Tag name    Description  
+
+job	Configures a batch job  
+step	Configures a batch step  
+tasklet	Configures a tasklet in a step   
+chunk	Configures a chunk in a step  
+job-repository	Configures a job repository for metadata  
+
