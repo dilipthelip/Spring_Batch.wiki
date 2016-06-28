@@ -154,9 +154,9 @@ By declaring the **Spring Batch namespace as the default namespace in the root X
 
 Tag name    Description  
 
-job	Configures a batch job  
-step	Configures a batch step  
-tasklet	Configures a tasklet in a step   
-chunk	Configures a chunk in a step  
-job-repository	Configures a job repository for metadata  
+**job**	- Configures a batch job  
+**step** - 	Configures a batch step  
+**tasklet** - 	Configures a tasklet in a step   
+**chunk** - 	Configures a chunk in a step  
+**job-repository** - 	Configures a job repository for metadata  
 
