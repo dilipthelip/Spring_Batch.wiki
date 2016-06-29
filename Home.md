@@ -201,21 +201,22 @@ The incrementer attribute provides a convenient way to create new job parameter 
 
 You can configure Spring Batch to validate job parameters and check that all required parameters are present before starting a job. To validate job parameters, you implement the JobParametersValidator interface:  
 
-`<batch:job id="importProductsJob">`
-  `(...)`
-  `<batch:validator ref="validator"/>`
-`</batch:job>`
+`<batch:job id="importProductsJob">`  
+  `(...)`  
+  `<batch:validator ref="validator"/>`  
+`</batch:job>`  
 
-`<bean id="validator" class="org.springframework.batch`
-                            `.core.job.DefaultJobParametersValidator">`
-  `<property name="requiredKeys">`
-    `<set>`
-      `<value>date</value>`
-    `</set>`
-  `</property>`
-  `<property name="optionalKeys">`
-    `<set>`
-      `<value>productId</value>`
-    `</set>`
-  `</property>`
-`</bean>`
+`<bean id="validator" class="org.springframework.batch`  
+                            `.core.job.DefaultJobParametersValidator">`  
+  `<property name="requiredKeys">`  
+    `<set>`  
+      `<value>date</value>`  
+    `</set>`  
+  `</property>`  
+  `<property name="optionalKeys">`  
+    `<set>`  
+      `<value>productId</value>`  
+    `</set>`  
+  `</property>`  
+`</bean>`  
+
