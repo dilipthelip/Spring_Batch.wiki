@@ -237,3 +237,19 @@ A tasklet corresponds to a transactional, potentially repeatable process occurri
 ## Chunk:  
 Spring Batch provides a tasklet class to process data in chunks: the ChunkOrientedTasklet. You typically use chunk-oriented tasklets for read-write processing. In chunk processing, Spring Batch reads data chunks from a source and transforms, validates, and then writes data chunks to a destination. In the online store case study, this corresponds to importing products into the database.  
 
+## Chunk attributes :  
+
+**reader** ->	Bean identifier used to read data from a chunk. The bean must implement the Spring Batch ItemReader interface.  
+**processor** ->	Bean identifier used to process data from a chunk. The bean must implement the Spring Batch ItemProcessor interface.  
+**writer**->	Bean identifier used to write data from a chunk. The bean must implement the Spring Batch ItemWriter interface.
+**commit-interval** -> 	Number of items to process before issuing a commit. When the number of items read reaches the commit interval number, the entire corresponding chunk is written out through the item writer and the transaction is committed.
+**skip-limit** -> 	Maximum number of skips during processing of the step. If processing reaches the skip limit, the next exception thrown on item processing (read, process, or write) causes the step to fail.  
+**skip-policy** -> 	Skip policy bean that implements the SkipPolicy interface.  
+**retry-policy** -> 	Retry policy bean that implements the RetryPolicy interface.  
+**retry-limit** -> 	Maximum number of retries.  
+**cache-capacity** ->	Cache capacity of the retry policy.  
+**reader-transactional-queue** ->	When reading an item from a JMS queue, whether reading is transactional.  
+**processor-transactional** -> 	Whether the processor used includes transactional processing.  
+**chunk-completion-policy** -> 	Completion policy bean for the chunk that implements the CompletionPolicy interface.  
+
+
