@@ -160,3 +160,4 @@ Tag name    Description
 **chunk** - 	Configures a chunk in a step  
 **job-repository** - 	Configures a job repository for metadata  
 
+![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/03fig02.jpg)
