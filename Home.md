@@ -229,5 +229,7 @@ You can configure Spring Batch to validate job parameters and check that all req
 
 A tasklet corresponds to a transactional, potentially repeatable process occurring in a step. You can write your own tasklet class by implementing the Tasklet interface or use the tasklet implementations provided by Spring Batch. Implementing your own tasklets is useful for specific tasks, such as decompressing an archive or cleaning a directory. Spring Batch provides more generic tasklet implementations, such as to call system commands or to do chunk-oriented processing.  
 
-
-
+**ref** -> 	A Spring bean identifier whose class implements the Tasklet interface. You must use this attribute when implementing a custom tasklet.
+**transaction-manager** -> The Spring transaction manager to use for tasklet transactions. By default, a tasklet is transactional, and the default value of the attribute is transactionManager.
+**start-limit** ->	The number of times Spring Batch can restart a tasklet for a retry.
+**allow-start-if-complete** ->	Specifies whether Spring Batch can restart a tasklet even if it completed for a retry.
