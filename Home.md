@@ -178,9 +178,7 @@ Tag name    Description
 
 ### Configuring jobs:
 
-Job attribute name
-
-Description
+## Job attributes:
 
 **id** - > Identifies the job.  
 **restartable**	- > Specifies whether Spring Batch can restart the job. The default is true.  
@@ -219,4 +217,11 @@ You can configure Spring Batch to validate job parameters and check that all req
     `</set>`  
   `</property>`  
 `</bean>`  
+
+## Step Attributes:  
+
+**next** -> 	The next step to execute in a sequence of steps.  
+**parent** -> 	The parent of the step configuration.  
+**abstract** - > 	Specifies whether the step definition is abstract. If true, this step is a parent step configuration for other steps. It doesn’t correspond to a concrete step configuration.  
+
 
