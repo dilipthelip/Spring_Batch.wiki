@@ -189,3 +189,5 @@ Description
 **parent** -> 	Defines the parent of this job.  
 **job-repository** - >	Specifies the job repository bean used for the job. Defaults to a jobRepository bean if none specified.  
 
+#### restartable:
+
