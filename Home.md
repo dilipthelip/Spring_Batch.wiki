@@ -182,9 +182,9 @@ Job attribute name
 
 Description
 
-**id	**Identifies the job.
-restartable	Specifies whether Spring Batch can restart the job. The default is true.
-incrementer	Refers to an entity used to set job parameter values. This entity is required when trying to launch a batch job through the startNextInstance method of the JobOperator interface.
-abstract	Specifies whether the job definition is abstract. If true, this job is a parent job configuration for other jobs. It doesn’t correspond to a concrete job configuration.
-parent	Defines the parent of this job.
-job-repository	Specifies the job repository bean used for the job. Defaults to a jobRepository bean if none specified.
+**id** - > Identifies the job.
+**restartable**	- > Specifies whether Spring Batch can restart the job. The default is true.
+**incrementer**	 -> Refers to an entity used to set job parameter values. This entity is required when trying to launch a batch job through the startNextInstance method of the JobOperator interface.
+**abstract**  ->	Specifies whether the job definition is abstract. If true, this job is a parent job configuration for other jobs. It doesn’t correspond to a concrete job configuration.
+**parent** -> 	Defines the parent of this job.
+**job-repository** - >	Specifies the job repository bean used for the job. Defaults to a jobRepository bean if none specified.
