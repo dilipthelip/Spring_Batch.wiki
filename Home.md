@@ -252,4 +252,7 @@ Spring Batch provides a tasklet class to process data in chunks: the ChunkOrient
 **processor-transactional** -> 	Whether the processor used includes transactional processing.  
 **chunk-completion-policy** -> 	Completion policy bean for the chunk that implements the CompletionPolicy interface.  
 
+Most of the attributes defined above have their equivalent child elements.
+
+![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/066fig01.jpg)
 
