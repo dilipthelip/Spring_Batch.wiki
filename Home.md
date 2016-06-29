@@ -161,3 +161,19 @@ Tag name    Description
 **job-repository** - 	Configures a job repository for metadata  
 
 ![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/03fig02.jpg)
+
+
+`<batch:job id="importProductsJob">`  
+  `(...)`  
+  `<batch:step id="readWriteStep">`  
+    `<batch:tasklet transaction-manager="transactionManager">`  
+      `<batch:chunk`  
+               `reader="productItemReader"`  
+               `processor="productItemProcessor"`  
+               `writer="productItemWriter"`  
+               `commit-interval="100"/>`  
+    `</batch:tasklet>`  
+  `</batch:step>`  
+`</batch:job>`  
+
+
