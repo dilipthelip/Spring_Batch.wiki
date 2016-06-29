@@ -189,5 +189,33 @@ Description
 **parent** -> 	Defines the parent of this job.  
 **job-repository** - >	Specifies the job repository bean used for the job. Defaults to a jobRepository bean if none specified.  
 
-#### restartable:
+#### restartable:  
 
+The restartable attribute specifies whether Spring Batch can restart a job. If false, Spring Batch can’t start the job more than once; if you try, Spring Batch throws the exception JobRestartException.  
+
+#### incrementer:  
+
+The incrementer attribute provides a convenient way to create new job parameter values. Note that the JobLauncher doesn’t need this feature because you must provide all parameter values explicitly. When the startNextInstance method of the JobOperator class launches a job, though, the method needs to determine new parameter values and use an instance of the JobParametersIncrementer interface:  
+
+## How to Validate a Job ?  
+
+You can configure Spring Batch to validate job parameters and check that all required parameters are present before starting a job. To validate job parameters, you implement the JobParametersValidator interface:  
+
+`<batch:job id="importProductsJob">`
+  `(...)`
+  `<batch:validator ref="validator"/>`
+`</batch:job>`
+
+`<bean id="validator" class="org.springframework.batch`
+                            `.core.job.DefaultJobParametersValidator">`
+  `<property name="requiredKeys">`
+    `<set>`
+      `<value>date</value>`
+    `</set>`
+  `</property>`
+  `<property name="optionalKeys">`
+    `<set>`
+      `<value>productId</value>`
+    `</set>`
+  `</property>`
+`</bean>`
