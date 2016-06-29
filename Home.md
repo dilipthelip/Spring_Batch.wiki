@@ -233,3 +233,7 @@ A tasklet corresponds to a transactional, potentially repeatable process occurri
 **transaction-manager** -> The Spring transaction manager to use for tasklet transactions. By default, a tasklet is transactional, and the default value of the attribute is transactionManager.  
 **start-limit** ->	The number of times Spring Batch can restart a tasklet for a retry.  
 **allow-start-if-complete** ->	Specifies whether Spring Batch can restart a tasklet even if it completed for a retry.  
+
+## Chunk:  
+Spring Batch provides a tasklet class to process data in chunks: the ChunkOrientedTasklet. You typically use chunk-oriented tasklets for read-write processing. In chunk processing, Spring Batch reads data chunks from a source and transforms, validates, and then writes data chunks to a destination. In the online store case study, this corresponds to importing products into the database.  
+
