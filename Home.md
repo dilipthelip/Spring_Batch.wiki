@@ -256,3 +256,30 @@ Most of the attributes defined above have their equivalent child elements.
 
 ![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/066fig01.jpg)
 
+
+## Configuring transactions :  
+
+Transactions in Spring Batch are an important topic: transactions contribute to the robustness of batch processes and work in combination with chunk processing.  
+
+ For JDBC, you use the DataSourceTransactionManager class as configured in the following snippet:  
+
+`<bean id="transactionManager">`  
+  `class="org.springframework.jdbc.datasource.DataSourceTransactionManager">`  
+  `<property name="dataSource" ref="batchDataSource"/>`  
+`</bean>`  
+
+Transactions have several attributes defining transactional behaviour, isolation, and timeout. These attributes specify how transactions behave and can affect performance. 
+
+![](https://www.safaribooksonline.com/library/view/spring-batch-in/9781935182955/070fig02_alt.jpg)
+
+The isolation attribute specifies the isolation level used for the database and what is visible from outside transactions  
+
+The propagation attribute specifies the transactional behavior to use. Choosing REQUIRED implies that processing will use the current transaction if it exists and create a new one if it doesn’t.   
+
+ If the timeout attribute is absent, the default timeout of the underlying system is used.  
+
+
+
+
+
+
