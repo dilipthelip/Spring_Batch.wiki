@@ -278,6 +278,21 @@ The propagation attribute specifies the transactional behavior to use. Choosing 
 
  If the timeout attribute is absent, the default timeout of the underlying system is used.  
 
+### Rollback and commit conventions in Spring and Java Enterprise Edition:  
+
+`<batch:tasklet>`  
+  `(...)`  
+  `<batch:no-rollback-exception-classes>`  
+    `<batch:include`  
+     `class="org.springframework.batch.item.validator.ValidationException"/>`  
+  `</batch:no-rollback-exception-classes>`  
+`</batch:tasklet>`  
+
+This is part of the tasklet element.
+
+In this snippet, Spring issues a commit even if the unchecked Spring Batch exception ValidationException is thrown during batch processing.  
+
+
 
 
 
